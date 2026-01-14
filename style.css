@@ -1,0 +1,21 @@
+body{
+  margin: 0;
+  padding: 0;
+  background: #F8FAFD;
+}
+svg{
+  width: 30px;
+  height: 30px;
+}
+header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #F8FAFD;
+}
+section{
+  display: flex;
+  height: 95vh;
+  margin-top: 20px;
+  background: #F8FAFD;
+}
